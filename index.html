@@ -10,10 +10,22 @@
 .hero .identity .portrait{display:block;position:static;width:clamp(100px,8.7vw,132px);height:auto;aspect-ratio:1;object-fit:cover;object-position:center top;border-radius:50%;border:3px solid #fcfbf7;outline:2px solid #ff5016;mask-image:none;mix-blend-mode:normal;margin:0;flex:none}
 .intro{padding-block:clamp(42px,4vw,68px)}
 @media(max-width:760px){.intro{padding:36px 0 0}.hero .identity .portrait{width:92px}.identity{gap:17px}.identity .meta{font-size:13px;letter-spacing:.8px}}
+
+.credential-grid{display:grid;grid-template-columns:1fr 1fr;gap:7%}
+.credential-group+ .credential-group{margin-top:42px}
+.credential-group h3{display:flex;align-items:center;gap:12px;margin:0 0 20px}
+.credential-group h3:before{content:"";width:4px;height:1em;background:var(--orange);flex:none}
+.credential-group ul{list-style:none;padding:0;margin:0}
+.credential-group li{border-top:1px solid #dadad4;padding:16px 0}
+.credential-group h4{margin:0 0 4px;font-size:1.1rem;line-height:1.35;letter-spacing:-.015em}
+.credential-group p{line-height:1.45}
+@media(min-width:761px) and (max-width:960px){nav{gap:16px;font-size:14px}.bar .btn{padding:0 12px}}
+@media(max-width:760px){.credential-grid{grid-template-columns:1fr;gap:34px}.credential-group+.credential-group{margin-top:34px}.credential-group h3{margin-bottom:16px}}
+@media(max-width:520px){.bottom{flex-wrap:wrap;gap:18px}.bottom a:last-child{margin-left:0}}
 </style></head>
 <body id="overview">
 <header><div class="wrap bar"><a href="#overview" class="logo" aria-label="Adetola Adelaja home">AA<span>.</span></a>
-<nav id="nav"><a href="#overview" class="active">Overview</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a></nav>
+<nav id="nav"><a href="#overview" class="active">Overview</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#research">Research</a></nav>
 <a class="btn dark" href="#contact">Get in touch</a><button aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav" id="menu">☰</button></div></header>
 <main>
 <div class="hero"><div class="wrap"><div class="intro">
@@ -37,7 +49,7 @@
 <div class="row"><small>May – Oct 2024</small><div><h3>Artificial Intelligence Technologies</h3><b>Software Engineering Intern</b><p>I built backend modules and REST APIs with Python, Django, PHP and MySQL, and helped test and deploy web applications.</p></div></div>
 <div class="row"><small>Nov 2023 – Jan 2024</small><div><h3>Ogun State Television</h3><b>Broadcast Engineering Intern</b><p>I monitored signal quality and helped engineers troubleshoot RF transmission and outside broadcasts.</p></div></div>
 <div class="row"><small>Education</small><div><h3>MSc Financial Engineering</h3><p>WorldQuant University · In progress</p><h3>BEng Telecommunication Engineering</h3><p>Air Force Institute of Technology, Kaduna · 2025</p></div></div></section>
-<section id="research"><div class="wrap">
+<section id="credentials" class="wrap"><h2>Credentials<span>.</span></h2><div class="credential-grid"><div><div class="credential-group"><h3>Memberships &amp; affiliations</h3><ul><li><h4>Nigerian Society of Engineers (NSE)</h4><p>Graduate Member · GMNSE</p></li><li><h4>Council for the Regulation of Engineering in Nigeria (COREN)</h4><p>Pupil Engineer · P-COREN</p></li><li><h4>Institute of Electrical and Electronics Engineers (IEEE)</h4><p>Member · Nigeria Section</p></li><li><h4>IEEE Young Professionals</h4><p>Professional affinity group</p></li><li><h4>International Association of Engineers (IAENG)</h4><p>Member · MIAENG</p></li><li><h4>Internet Society (ISOC)</h4><p>Member · Nigeria Chapter</p></li></ul></div><div class="credential-group"><h3>Conference certificates</h3><ul><li><h4>IEEE NIGERCON 2026</h4><p>Author certificate · University of Lagos</p></li><li><h4>IEEE CTUS-EMEA 2025</h4><p>Accepted technical author certificate · Abuja</p></li><li><h4>IEEE CTUS-EMEA 2025</h4><p>Certificate of attendance · Abuja</p></li></ul></div></div><div><div class="credential-group"><h3>Certifications &amp; training</h3><ul><li><h4>Executive Diploma in Engineering Management</h4><p>UniAthena · Course completed 1 March 2026</p></li><li><h4>Diploma in Software Engineering</h4><p>Artificial Intelligence Technologies (AITECH)</p></li><li><h4>Computer Hardware and Networking</h4><p>Iszytech Computers and Technologies · 2017–2020</p></li><li><h4>Root Server System Essentials</h4><p>Internet Corporation for Assigned Names and Numbers (ICANN)</p></li></ul></div><div class="credential-group"><h3>Internet Society digital badges</h3><ul><li><h4>Introductions to Online Privacy</h4><p>Learning @ ISOC · 8 December 2025</p></li><li><h4>Privacy Frameworks</h4><p>Learning @ ISOC · 8 December 2025</p></li><li><h4>Individual Privacy Rights: It’s Complicated</h4><p>Learning @ ISOC · 8 December 2025</p></li><li><h4>Protecting Online Privacy Through Ethical Data Collection</h4><p>Learning @ ISOC · 8 December 2025</p></li></ul></div></div></div></section><section id="research"><div class="wrap">
 <h2>Research<span>.</span></h2>
 <p class="updated">Publication stages as of 13 December 2026</p>
 <div class="tools" hidden>
@@ -65,7 +77,7 @@
 <article class="paper row" data-status="In preparation"><div><b class="status">In preparation</b></div><div><h3>Edge-Assisted Surveillance for Critical Telecommunications Infrastructure Using PIR/ESP32-CAM, OpenCV Human Detection, and Persistent Incident Escalation</h3><p class="authors"><strong>A. T. Adelaja</strong>, D. N. Ohaegbuchi, and R. E. Ozioko</p><p class="venue">Working manuscript</p><p class="note">Provisional author list</p></div></article>
 <article class="paper row" data-status="In preparation"><div><b class="status">In preparation</b></div><div><h3>Experimental Characterization of an Event-Triggered Multizone Surveillance Sensor System for Resource-Constrained Critical Infrastructure</h3><p class="authors"><strong>A. T. Adelaja</strong> and D. N. Ohaegbuchi</p><p class="venue">Working manuscript</p><p class="note">Provisional author list</p></div></article>
 <article class="paper row" data-status="In preparation"><div><b class="status">In preparation</b></div><div><h3>Simulation-Driven Resilience and Edge-AI Performance Analysis of an Event-Triggered Surveillance Architecture for Remote Telecommunication Infrastructure</h3><p class="authors"><strong>A. T. Adelaja</strong>, O. Adekogba, M. F. Ohemu, and C. Alabi</p><p class="venue">Working manuscript</p><p class="note">Provisional author list</p></div></article>
-</div><a class="return" href="#research">Back to research filters</a></div></section></main><footer id="contact"><div class="wrap"><h2>Get in touch<span>.</span></h2><p>I’m open to engineering roles and research collaborations.</p><a href="mailto:adetolarge@gmail.com">adetolarge@gmail.com</a><div class="bottom"><a href="https://www.linkedin.com/in/adelaja-adetola">LinkedIn</a><a href="https://github.com/adetolarge">GitHub</a><a href="#overview">Back to top</a></div></div></footer>
+</div><a class="return" href="#research">Back to research filters</a></div></section></main><footer id="contact"><div class="wrap"><h2>Get in touch<span>.</span></h2><p>I’m open to engineering roles and research collaborations.</p><a href="mailto:adetolarge@gmail.com">adetolarge@gmail.com</a><div class="bottom"><a href="https://www.linkedin.com/in/adelaja-adetola">LinkedIn</a><a href="https://github.com/adetolarge">GitHub</a><a href="#credentials">Credentials</a><a href="#overview">Back to top</a></div></div></footer>
 <script src="app.js"></script><script>
 (()=>{
 const $=s=>document.querySelector(s), search=$('#query'), reset=$('#reset'), rows=[...document.querySelectorAll('.paper')], buttons=[...document.querySelectorAll('#stages button')];
